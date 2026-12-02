@@ -1,0 +1,18 @@
+{
+  "name": "viztracer",
+  "version": "1.0.0",
+  "title": "مكتبة viztracer للغة APL",
+  "description": "تتبع وتصور التنفيذ. كلمات عربية للغة APL تلف حزمة viztracer.",
+  "entry": "viztracer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "viztracer"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "viztracer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-viztracer"
+}
