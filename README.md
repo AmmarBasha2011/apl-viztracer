@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة viztracer للغة APL
 
 تتبع وتصور التنفيذ. كلمات عربية للغة APL تلف حزمة Python الحقيقية `viztracer`.
